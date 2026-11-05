@@ -3,533 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="All projects by Moson Emma (Ssong_Pro) — web development, design and digital tools.">
-    <meta name="theme-color" content="#15130F">
-    <title>All Projects — Moson Emma</title>
+    <meta name="description" content="Explore MOTECH TECHNOLOGY's software engineering services and selected digital work.">
+    <meta name="theme-color" content="#f6f8fc">
+    <title>Services &amp; Work — MOTECH TECHNOLOGY</title>
+    <script>
+        (() => {
+            const savedTheme = localStorage.getItem('motech-theme');
+            document.documentElement.dataset.theme = savedTheme === 'dark' ? 'dark' : 'light';
+        })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/png" href="Photos/Moson.png">
+    <link rel="icon" type="image/svg+xml" href="Photos/motech-icon.svg">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="navbar">
+    <nav class="navbar navbar-curved" aria-label="Main navigation">
         <div class="nav-container">
-            <div class="logo">
-                <span class="logo-text">moson<span class="dot">.</span>emma<span class="paren">()</span></span>
+            <a class="logo" href="index.html#home" aria-label="MOTECH TECHNOLOGY home">
+                <span class="brand-mark" aria-hidden="true">M</span>
+                <span class="logo-text"><span>MOTECH</span><span class="logo-subtitle">TECHNOLOGY</span></span>
+            </a>
+            <div class="nav-center" id="primary-menu">
+                <ul class="nav-menu">
+                    <li class="nav-dropdown">
+                        <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="solutions-menu">
+                            Solutions <span class="dropdown-chevron" aria-hidden="true">⌄</span>
+                        </button>
+                        <ul class="dropdown-menu" id="solutions-menu">
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">01</span><span><strong>Web development</strong><small>Websites built for growth</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">02</span><span><strong>Mobile applications</strong><small>Useful experiences on the go</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">03</span><span><strong>Custom software</strong><small>Tools that fit your workflow</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">04</span><span><strong>UI / UX design</strong><small>Simple, thoughtful interfaces</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">05</span><span><strong>APIs &amp; integrations</strong><small>Connected digital systems</small></span></a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="#work" class="nav-link active">Our work</a></li>
+                    <li><a href="index.html#approach" class="nav-link">Approach</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a class="nav-action nav-action-primary" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
+                    <a class="nav-action nav-action-secondary" href="#work">View my projects</a>
+                </div>
             </div>
-            <ul class="nav-menu">
-                <li><a href="index.html#home" class="nav-link">home</a></li>
-                <li><a href="index.html#about" class="nav-link">about</a></li>
-                <li><a href="projects.html" class="nav-link active">work</a></li>
-                <li><a href="index.html#skills" class="nav-link">skills</a></li>
-                <li><a href="index.html#contact" class="nav-link">contact</a></li>
-            </ul>
-            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <span class="theme-switch-track" aria-hidden="true">
+                    <span class="theme-switch-thumb">
+                        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24"><path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg>
+                        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42 1.42m11.3-11.3 1.42-1.42"></path></svg>
+                    </span>
+                </span>
+                <span class="theme-toggle-label">Dark mode</span>
+            </button>
+            <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
                 <span></span><span></span><span></span>
             </button>
         </div>
     </nav>
 
     <main id="main">
-    <section style="padding-top: 140px;">
-        <div class="container">
-            <div class="section-head reveal">
-                <p class="eyebrow">archive</p>
-                <h2 class="section-title">All projects</h2>
-                <p class="section-note">Everything I've worked on, client and personal. Click through for details.</p>
-            </div>
-
-            <!-- Project ideas (moved from homepage) -->
-            <div id="project-ideas" class="section-head reveal" style="margin-top:24px;" role="region" aria-labelledby="ideas-title">
-                <p class="eyebrow">project ideas</p>
-                <h3 id="ideas-title" class="section-title" style="font-size:1.2rem;">Web development ideas to build</h3>
-                <p class="section-note">Practical concepts pulled together for inspiration — starter ideas and tech hints.</p>
-            </div>
-
-            <div class="ideas-controls" aria-hidden="false">
-                <label for="idea-search" class="sr-only">Search ideas</label>
-                <input id="idea-search" type="search" placeholder="Search ideas (title, tags)" aria-label="Search project ideas">
-
-                <div class="tag-filters" role="toolbar" aria-label="Filter by tech stack">
-                    <button class="filter-btn" data-tag="all" aria-pressed="true">All</button>
-                    <button class="filter-btn" data-tag="HTML">HTML</button>
-                    <button class="filter-btn" data-tag="CSS">CSS</button>
-                    <button class="filter-btn" data-tag="JS">JS</button>
-                    <button class="filter-btn" data-tag="React">React</button>
-                    <button class="filter-btn" data-tag="MERN">MERN</button>
-                    <button class="filter-btn" data-tag="API">API</button>
+        <section class="projects-hero">
+            <div class="container projects-hero-grid">
+                <div class="projects-hero-copy reveal">
+                    <p class="eyebrow">Services &amp; selected work</p>
+                    <h1 class="hero-title">Software for the way <span class="gradient-text">you work.</span></h1>
+                    <p class="hero-subtitle">From your first online presence to the systems behind your business, we build practical technology around the people who use it.</p>
+                    <a class="btn btn-primary" href="index.html#contact">Tell us what you need <span aria-hidden="true">↗</span></a>
                 </div>
-                <div style="margin-left:auto;">
-                    <button id="show-more" class="btn btn-secondary">Show more</button>
+                <div class="projects-hero-image reveal">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="A team collaborating on a digital project" fetchpriority="high">
+                    <div class="image-caption"><span class="live-dot" aria-hidden="true"></span> Ideas, engineered into action</div>
                 </div>
             </div>
+        </section>
 
-            <div class="ideas-grid" style="margin-bottom:28px;">
-                <article class="idea-card reveal" data-difficulty="beginner" data-hours="6">
-                    <div class="idea-meta">
-                        <h3>Personal Portfolio Website</h3>
-                        <span class="idea-badges"><span class="badge level">Beginner</span><span class="badge hours">~6h</span></span>
-                    </div>
-                    <p>Create a responsive portfolio to showcase skills, projects, education and contact information.</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JS</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="beginner" data-hours="4">
-                    <div class="idea-meta">
-                        <h3>To-Do List App</h3>
-                        <span class="idea-badges"><span class="badge level">Beginner</span><span class="badge hours">~4h</span></span>
-                    </div>
-                    <p>A simple to-do app to add, edit, delete and mark tasks complete with local storage.</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JS</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="beginner" data-hours="5">
-                    <div class="idea-meta">
-                        <h3>Weather App</h3>
-                        <span class="idea-badges"><span class="badge level">Beginner</span><span class="badge hours">~5h</span></span>
-                    </div>
-                    <p>Show real-time weather information for any city using a weather API and friendly UI.</p>
-                    <div class="project-tags">
-                        <span class="tag">API</span>
-                        <span class="tag">Fetch</span>
-                        <span class="tag">UI</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>E-commerce Website</h3>
-                    <p>Build a complete online store with product listing, cart, checkout and order management.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Payments</span>
-                        <span class="tag">Responsive</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Real-time Chat Application</h3>
-                    <p>Build a chat app with private rooms and messaging using WebSocket or Socket.io.</p>
-                    <div class="project-tags">
-                        <span class="tag">Socket.io</span>
-                        <span class="tag">Node.js</span>
-                        <span class="tag">Realtime</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Video Streaming App</h3>
-                    <p>Develop a video platform with uploads, playlists and user authentication.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Cloud</span>
-                        <span class="tag">Auth</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Blog Website</h3>
-                    <p>Develop a blogging platform with create, read, update, delete (CRUD), categories and comments.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Markdown</span>
-                        <span class="tag">SEO</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Social Media Dashboard</h3>
-                    <p>Create a dashboard to analyze social media stats like followers, likes and engagement.</p>
-                    <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">Charts</span>
-                        <span class="tag">API</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Event Management System</h3>
-                    <p>Manage events, users, bookings, schedules and send email reminders for attendees.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Payments</span>
-                        <span class="tag">Email</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Expense Tracker</h3>
-                    <p>Track income and expenses with charts and reports to manage personal finances efficiently.</p>
-                    <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">Chart.js</span>
-                        <span class="tag">Node.js</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Food Ordering Website</h3>
-                    <p>Build a restaurant ordering system with menu, cart, payment and order tracking.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Payments</span>
-                        <span class="tag">Orders</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Notes App</h3>
-                    <p>Create a notes app to add, edit, delete and search notes with categories and syncing.</p>
-                    <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">Node.js</span>
-                        <span class="tag">Sync</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Image Gallery</h3>
-                    <p>Create an image gallery with upload, delete, categories and a responsive lightbox.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Cloud</span>
-                        <span class="tag">Responsive</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Online Survey Form</h3>
-                    <p>Create a survey form builder to collect responses and view results in charts.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Charts</span>
-                        <span class="tag">Forms</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Gym Website</h3>
-                    <p>Build a gym site with trainer profiles, membership plans, schedules and contact forms.</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">Forms</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Online Learning Platform</h3>
-                    <p>Build a platform for courses, lessons, quizzes and progress tracking for students.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Auth</span>
-                        <span class="tag">Analytics</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Job Portal Website</h3>
-                    <p>Build a job portal for seekers and employers to post, search and apply for jobs.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Search</span>
-                        <span class="tag">Auth</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Real Estate Website</h3>
-                    <p>List properties for sale/rent with search, filters and detailed property pages.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Maps</span>
-                        <span class="tag">Search</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Password Manager</h3>
-                    <p>Develop a secure app to store and manage passwords with encryption and backups.</p>
-                    <div class="project-tags">
-                        <span class="tag">Security</span>
-                        <span class="tag">Encryption</span>
-                        <span class="tag">Auth</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Recipe Finder App</h3>
-                    <p>Search recipes, view ingredients and cooking steps, and filter by category.</p>
-                    <div class="project-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">API</span>
-                        <span class="tag">Filters</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal">
-                    <h3>Travel Website</h3>
-                    <p>Create a travel site to explore places, hotels, packages and booking options.</p>
-                    <div class="project-tags">
-                        <span class="tag">MERN</span>
-                        <span class="tag">Maps</span>
-                        <span class="tag">Bookings</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="40">
-                    <div class="idea-meta">
-                        <h3>Mobile App (Cross-platform)</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~40h</span></span>
-                    </div>
-                    <p>Build a cross-platform mobile app (React Native / Flutter) with local storage, push notifications and basic offline support.</p>
-                    <div class="project-tags">
-                        <span class="tag">React Native</span>
-                        <span class="tag">Flutter</span>
-                        <span class="tag">Mobile</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="24">
-                    <div class="idea-meta">
-                        <h3>Backend API Service</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~24h</span></span>
-                    </div>
-                    <p>Design and implement a RESTful or GraphQL API with authentication, versioning, and documentation (OpenAPI).</p>
-                    <div class="project-tags">
-                        <span class="tag">Node.js</span>
-                        <span class="tag">API</span>
-                        <span class="tag">OpenAPI</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="12">
-                    <div class="idea-meta">
-                        <h3>Authentication / SSO</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~12h</span></span>
-                    </div>
-                    <p>Implement secure authentication with JWT / OAuth2, account management, and optional SSO integration.</p>
-                    <div class="project-tags">
-                        <span class="tag">Auth</span>
-                        <span class="tag">OAuth2</span>
-                        <span class="tag">Security</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="10">
-                    <div class="idea-meta">
-                        <h3>CI / CD Pipeline</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~10h</span></span>
-                    </div>
-                    <p>Set up automated builds, tests, and deployment using GitHub Actions / GitLab CI. Include linting and security checks.</p>
-                    <div class="project-tags">
-                        <span class="tag">CI</span>
-                        <span class="tag">GitHub Actions</span>
-                        <span class="tag">Automation</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="16">
-                    <div class="idea-meta">
-                        <h3>Infrastructure as Code</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~16h</span></span>
-                    </div>
-                    <p>Define cloud infrastructure with Terraform or Pulumi, including networking, storage, and managed services.</p>
-                    <div class="project-tags">
-                        <span class="tag">Terraform</span>
-                        <span class="tag">Cloud</span>
-                        <span class="tag">IaC</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="12">
-                    <div class="idea-meta">
-                        <h3>Observability &amp; Monitoring</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~12h</span></span>
-                    </div>
-                    <p>Build dashboards and alerts (Prometheus, Grafana) for service metrics, logs, and uptime monitoring.</p>
-                    <div class="project-tags">
-                        <span class="tag">Monitoring</span>
-                        <span class="tag">Prometheus</span>
-                        <span class="tag">Grafana</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="12">
-                    <div class="idea-meta">
-                        <h3>Automated Test Suite</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~12h</span></span>
-                    </div>
-                    <p>Write unit, integration, and end-to-end tests; wire them into CI and aim for reliable, fast feedback loops.</p>
-                    <div class="project-tags">
-                        <span class="tag">Testing</span>
-                        <span class="tag">Jest</span>
-                        <span class="tag">Cypress</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="advanced" data-hours="20">
-                    <div class="idea-meta">
-                        <h3>Performance &amp; Load Testing</h3>
-                        <span class="idea-badges"><span class="badge level">Advanced</span><span class="badge hours">~20h</span></span>
-                    </div>
-                    <p>Run benchmark and load tests, identify bottlenecks, and add caching or scaling strategies to improve latency and throughput.</p>
-                    <div class="project-tags">
-                        <span class="tag">Load</span>
-                        <span class="tag">k6</span>
-                        <span class="tag">Performance</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="advanced" data-hours="14">
-                    <div class="idea-meta">
-                        <h3>Security Audit &amp; Hardening</h3>
-                        <span class="idea-badges"><span class="badge level">Advanced</span><span class="badge hours">~14h</span></span>
-                    </div>
-                    <p>Perform dependency scans, penetration checks, and implement best-practice hardening (CSP, secure headers, secrets management).</p>
-                    <div class="project-tags">
-                        <span class="tag">Security</span>
-                        <span class="tag">SAST</span>
-                        <span class="tag">CSP</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="10">
-                    <div class="idea-meta">
-                        <h3>Database Migration System</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~10h</span></span>
-                    </div>
-                    <p>Implement repeatable database migrations and rollbacks (Flyway / Liquibase / Knex) with CI integration.</p>
-                    <div class="project-tags">
-                        <span class="tag">DB</span>
-                        <span class="tag">Migrations</span>
-                        <span class="tag">CI</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="8">
-                    <div class="idea-meta">
-                        <h3>Developer Docs &amp; Portal</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~8h</span></span>
-                    </div>
-                    <p>Build a documentation site with API docs, setup guides, and onboarding steps for new developers (Docusaurus / MkDocs).</p>
-                    <div class="project-tags">
-                        <span class="tag">Docs</span>
-                        <span class="tag">Docusaurus</span>
-                        <span class="tag">Onboarding</span>
-                    </div>
-                </article>
-
-                <article class="idea-card reveal" data-difficulty="intermediate" data-hours="10">
-                    <div class="idea-meta">
-                        <h3>Developer Tools &amp; CLI</h3>
-                        <span class="idea-badges"><span class="badge level">Intermediate</span><span class="badge hours">~10h</span></span>
-                    </div>
-                    <p>Create CLI tools or developer SDKs to automate repetitive workflows and improve developer productivity.</p>
-                    <div class="project-tags">
-                        <span class="tag">CLI</span>
-                        <span class="tag">Node.js</span>
-                        <span class="tag">Automation</span>
-                    </div>
-                </article>
+        <section class="section-shell service-detail-section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">How we can help</p>
+                    <h2 class="section-title">The right technology for your next step.</h2>
+                    <p class="section-note">Start with one clear need. We’ll shape the right solution and help you build on it over time.</p>
+                </div>
+                <div class="solution-grid">
+                    <article class="solution-card reveal">
+                        <span class="solution-number">01</span>
+                        <div><h3>Websites &amp; digital experiences</h3><p>Professional, responsive websites that clearly communicate your value and make it easy for customers to take action.</p><span class="solution-tags">Business websites · Landing pages · Website redesign</span></div>
+                    </article>
+                    <article class="solution-card reveal">
+                        <span class="solution-number">02</span>
+                        <div><h3>Web &amp; mobile applications</h3><p>Useful, intuitive applications that streamline day-to-day tasks and deliver a smooth experience across devices.</p><span class="solution-tags">Customer portals · Internal tools · Mobile-ready products</span></div>
+                    </article>
+                    <article class="solution-card reveal">
+                        <span class="solution-number">03</span>
+                        <div><h3>Backend, APIs &amp; integrations</h3><p>Dependable services and connections that help your applications share information and support your workflows.</p><span class="solution-tags">API development · Data workflows · Third-party integrations</span></div>
+                    </article>
+                    <article class="solution-card reveal">
+                        <span class="solution-number">04</span>
+                        <div><h3>Product improvement &amp; support</h3><p>Practical updates, performance improvements, and ongoing guidance to keep your software working well as needs change.</p><span class="solution-tags">Feature updates · Quality checks · Technical support</span></div>
+                    </article>
+                </div>
             </div>
+        </section>
 
-            <div class="projects-grid">
-                <article class="project-card reveal">
-                    <div class="project-image" style="background: var(--gold);"></div>
-                    <div class="project-info">
-                        <p class="project-meta">client work</p>
-                        <h3>CSYDI Organization Website</h3>
-                        <p>A complete, responsive website for Creation Steppers Youth Development Initiative, built to showcase their mission and connect them with their community.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                        <a href="https://creation-steppers.netlify.app/" target="_blank" rel="noopener" class="project-link">Visit live site →</a>
+        <section id="work" class="section-shell portfolio-section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Featured project</p>
+                    <h2 class="section-title">Built to bring a community together.</h2>
+                    <p class="section-note">A live digital experience, designed around the goals of the organization and the people it serves.</p>
+                </div>
+                <article class="case-study reveal">
+                    <a class="case-study-image" href="https://creation-steppers.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Creation Steppers website">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A community team collaborating on a project" loading="lazy" decoding="async">
+                        <span class="image-link-icon" aria-hidden="true">↗</span>
+                    </a>
+                    <div class="case-study-content">
+                        <p class="project-meta"><span class="project-status"></span> Live website <span class="project-divider">/</span> Non-profit</p>
+                        <h3>Creation Steppers Youth Development Initiative</h3>
+                        <p>A clear, welcoming online home for the organization's mission, programs, and community sign-up information—making it easier for people to discover its work and get involved.</p>
+                        <div class="project-tags"><span class="tag">Responsive web design</span><span class="tag">Frontend development</span><span class="tag">Community-focused</span></div>
+                        <a href="https://creation-steppers.netlify.app/" target="_blank" rel="noopener noreferrer" class="text-link">Explore the live website <span aria-hidden="true">↗</span></a>
                     </div>
                 </article>
-
-                <article class="project-card reveal">
-                    <div class="project-image" style="background: var(--teal);"></div>
-                    <div class="project-info">
-                        <p class="project-meta">personal build</p>
-                        <h3>E-Commerce Platform</h3>
-                        <p>A full-stack e-commerce platform with a product catalog, shopping cart, and payment integration.</p>
-                        <div class="project-tags">
-                            <span class="tag">React</span>
-                            <span class="tag">Node.js</span>
-                            <span class="tag">MongoDB</span>
-                        </div>
-                        <a href="#" class="project-link">Case study →</a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-image" style="background: #C1633B;"></div>
-                    <div class="project-info">
-                        <p class="project-meta">personal build</p>
-                        <h3>Task Management App</h3>
-                        <p>A collaborative task manager with real-time updates and team features, built with Vue.js and Firebase.</p>
-                        <div class="project-tags">
-                            <span class="tag">Vue.js</span>
-                            <span class="tag">Firebase</span>
-                            <span class="tag">Realtime</span>
-                        </div>
-                        <a href="#" class="project-link">Case study →</a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-image" style="background: var(--gold);"></div>
-                    <div class="project-info">
-                        <p class="project-meta">personal build</p>
-                        <h3>Weather Dashboard</h3>
-                        <p>An interactive weather dashboard with API integrations and charting for forecasts and historical data.</p>
-                        <div class="project-tags">
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">API</span>
-                            <span class="tag">Charts</span>
-                        </div>
-                        <a href="#" class="project-link">Case study →</a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-image" style="background: var(--teal);"></div>
-                    <div class="project-info">
-                        <p class="project-meta">personal build</p>
-                        <h3>Social Media Analytics</h3>
-                        <p>An analytics dashboard for tracking engagement, growth, and campaign performance with visualizations.</p>
-                        <div class="project-tags">
-                            <span class="tag">React</span>
-                            <span class="tag">Chart.js</span>
-                            <span class="tag">API</span>
-                        </div>
-                        <a href="#" class="project-link">Case study →</a>
-                    </div>
-                </article>
+                <p class="portfolio-note">Every organization has a different story. <a href="index.html#contact">Let's talk about yours <span aria-hidden="true">→</span></a></p>
             </div>
+        </section>
 
-            <div style="text-align:center; margin-top:56px;">
-                <a href="index.html#projects" class="btn btn-secondary">Back to overview</a>
+        <section class="project-cta-section">
+            <div class="container project-cta reveal">
+                <div><p class="eyebrow">Your next project</p><h2>Let's make technology work for you.</h2></div>
+                <a class="btn btn-primary" href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a>
             </div>
-        </div>
-    </section>
+        </section>
     </main>
 
     <footer class="footer">
-        <p>© 2026 Moson Emma (Ssong_Pro). Built with HTML, CSS &amp; JS.</p>
+        <a class="logo footer-logo" href="index.html#home"><span class="brand-mark" aria-hidden="true">M</span><span class="logo-text">MOTECH <span>TECHNOLOGY</span></span></a>
+        <p>Building digital experiences for a more connected world.</p>
+        <small>© 2026 MOTECH TECHNOLOGY. All rights reserved.</small>
     </footer>
 
     <script src="script.js"></script>
