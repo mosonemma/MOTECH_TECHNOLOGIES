@@ -102,12 +102,24 @@ if (prefersReducedMotion || !('IntersectionObserver' in window)) {
 }
 
 const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+
+function setFormStatus(message, type) {
+    if (!formStatus) return;
+    formStatus.hidden = false;
+    formStatus.className = `form-status ${type}`;
+    formStatus.textContent = message;
+}
 
 if (contactForm) {
     contactForm.addEventListener('submit', async event => {
         event.preventDefault();
 
         if (!contactForm.reportValidity()) return;
+
+        // Silently drop bot submissions: the honeypot must stay empty.
+        const honeypot = contactForm.querySelector('[name="_gotcha"]');
+        if (honeypot && honeypot.value) return;
 
         const submitButton = contactForm.querySelector('button[type="submit"]');
         if (!submitButton) return;
@@ -124,13 +136,16 @@ if (contactForm) {
             });
 
             if (!response.ok) {
+                setFormStatus('We could not send your inquiry. Please try again shortly.', 'error');
                 showToast('We could not send your inquiry. Please try again shortly.', 'error');
                 return;
             }
 
+            setFormStatus('Thank you. Your inquiry has been sent, and we will be in touch soon.', 'success');
             showToast('Thanks for reaching out. Your inquiry has been sent.', 'success');
             contactForm.reset();
         } catch {
+            setFormStatus('A network error prevented your inquiry from sending. Please try again.', 'error');
             showToast('A network error prevented your inquiry from sending. Please try again.', 'error');
         } finally {
             submitButton.disabled = false;

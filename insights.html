@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practical MOTECH TECHNOLOGY guides on websites, software, and planning digital projects.">
+    <meta name="theme-color" content="#f6f8fc">
+    <title>Insights — MOTECH TECHNOLOGY</title>
+    <script>
+        (() => {
+            const savedTheme = localStorage.getItem('motech-theme');
+            document.documentElement.dataset.theme = savedTheme === 'dark' ? 'dark' : 'light';
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="Photos/motech-icon.svg">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="navbar navbar-curved" aria-label="Main navigation">
+        <div class="nav-container">
+            <a class="logo" href="index.html#home" aria-label="MOTECH TECHNOLOGY home"><span class="brand-mark" aria-hidden="true">M</span><span class="logo-text"><span>MOTECH</span><span class="logo-subtitle">TECHNOLOGY</span></span></a>
+            <div class="nav-center" id="primary-menu">
+                <ul class="nav-menu">
+                    <li class="nav-dropdown">
+                        <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="solutions-menu">Solutions <span class="dropdown-chevron" aria-hidden="true">⌄</span></button>
+                        <ul class="dropdown-menu" id="solutions-menu">
+                            <li class="dropdown-heading"><span>What we build</span><small>Focused digital solutions for growing teams</small></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">01</span><span><strong>Web development</strong><small>Websites built for growth</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">02</span><span><strong>Mobile applications</strong><small>Useful experiences on the go</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">03</span><span><strong>Custom software</strong><small>Tools that fit your workflow</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">04</span><span><strong>UI / UX design</strong><small>Simple, thoughtful interfaces</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">05</span><span><strong>APIs &amp; integrations</strong><small>Connected digital systems</small></span></a></li>
+                            <li class="dropdown-footer"><a href="index.html#services">View all services <span aria-hidden="true">↗</span></a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="projects.html#work" class="nav-link">Our work</a></li>
+                    <li><a href="index.html#approach" class="nav-link">Approach</a></li>
+                    <li><a href="insights.html" class="nav-link active" aria-current="page">Insights</a></li>
+                    <li><a href="future-research.html" class="nav-link">Research</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a class="nav-action nav-action-primary" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
+                    <a class="nav-action nav-action-secondary" href="about.html">About Motech</a>
+                </div>
+            </div>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+                <span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb">
+                    <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24"><path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg>
+                    <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42 1.42m11.3-11.3 1.42-1.42"></path></svg>
+                </span></span><span class="theme-toggle-label">Dark mode</span>
+            </button>
+            <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <main id="main">
+        <section class="projects-hero insights-hero">
+            <div class="container projects-hero-grid">
+                <div class="projects-hero-copy reveal">
+                    <div class="dynamic-island" aria-label="MOTECH Technology studio, online">
+                        <span class="island-mark" aria-hidden="true">M</span>
+                        <span class="island-label"><strong>MOTECH</strong><small>Digital studio</small></span>
+                        <span class="island-live"><span class="island-pulse"></span> Online</span>
+                    </div>
+                    <h1 class="hero-title">Ideas for making technology <span class="gradient-text">work better.</span></h1>
+                    <p class="hero-subtitle">Clear, practical guidance on websites, software, and digital projects—written to help you make well-informed decisions.</p>
+                    <div class="hero-context">
+                        <p class="context-line">From the team at MOTECH TECHNOLOGY—digital product studio building thoughtful websites and useful software.</p>
+                        <p class="context-line">We share practical lessons from our work so you can approach your own digital projects with greater clarity and confidence.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#articles">Browse the guides <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="projects-hero-image insights-hero-image reveal">
+                    <img src="Photos/IMG_1200.jpg" alt="A MOTECH development workspace used for planning and building digital projects" fetchpriority="high">
+                    <div class="image-caption"><span class="live-dot" aria-hidden="true"></span> Practical ideas, clearly explained</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="articles" class="section-shell insights-list-section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <div class="section-island"><span class="section-island-brand" aria-hidden="true">M</span><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">Guides &amp; perspectives</span><span class="section-island-live" aria-hidden="true"></span></div>
+                    <h2 class="section-title">Useful advice for building your digital presence.</h2>
+                    <p class="section-note">Begin with the question you are working through. Each guide focuses on practical decisions and clear next steps.</p>
+                </div>
+                <div class="insights-article-grid">
+                    <a class="insight-card insight-card-featured reveal" href="#website-checklist">
+                        <span class="insight-card-meta">WEB STRATEGY <span>5 MIN READ</span></span>
+                        <h3>A practical website launch checklist for small businesses</h3>
+                        <p>Review your content, mobile experience, contact details, and measurement basics before the site goes live.</p>
+                        <span class="insight-card-link">Read the guide <span aria-hidden="true">↓</span></span>
+                    </a>
+                    <a class="insight-card reveal" href="#software-fit">
+                        <span class="insight-card-meta">SOFTWARE <span>4 MIN READ</span></span>
+                        <h3>Custom software or an off-the-shelf tool?</h3>
+                        <p>Compare the total cost, suitability, and flexibility of each option before deciding how to support your workflow.</p>
+                        <span class="insight-card-link">Read the guide <span aria-hidden="true">↓</span></span>
+                    </a>
+                    <a class="insight-card reveal" href="#project-brief">
+                        <span class="insight-card-meta">PROJECT PLANNING <span>3 MIN READ</span></span>
+                        <h3>What to include in a useful software project brief</h3>
+                        <p>Provide the context a development partner needs to understand your idea and estimate the work accurately.</p>
+                        <span class="insight-card-link">Read the guide <span aria-hidden="true">↓</span></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="insight-articles-section" aria-label="Full guides">
+            <div class="container insight-article-list">
+                <article class="insight-article reveal" id="website-checklist">
+                    <p class="eyebrow">Web strategy · 5 min read</p>
+                    <h2>A practical website launch checklist for small businesses</h2>
+                    <p class="insight-article-intro">A successful launch is more than pressing “publish.” A few straightforward checks can make your site easier to use and more useful from day one.</p>
+                    <h3>Make the purpose clear</h3>
+                    <p>Give each important page a clear job. Visitors should quickly understand what you offer, who it is for, and what they can do next. Use plain language for headings and keep contact or booking options easy to find.</p>
+                    <h3>Check real devices and real content</h3>
+                    <p>Try the site on a phone as well as a computer. Check that text is readable, buttons are easy to tap, images load correctly, and forms can be completed without friction. Proofread names, prices, opening hours, links, and contact details.</p>
+                    <h3>Cover the basics behind the scenes</h3>
+                    <p>Use a domain you control, enable HTTPS, and make sure someone is responsible for updates and backups. Add page titles and descriptions that accurately describe your business. If you use analytics, choose a tool that fits your privacy obligations and explain tracking appropriately.</p>
+                    <h3>Plan what happens after launch</h3>
+                    <p>Decide who will update the site, how customers can report a problem, and what success looks like. A simple review of inquiries, popular pages, or completed bookings can guide useful improvements over time.</p>
+                </article>
+                <article class="insight-article reveal" id="software-fit">
+                    <p class="eyebrow">Software · 4 min read</p>
+                    <h2>Custom software or an off-the-shelf tool?</h2>
+                    <p class="insight-article-intro">There is no universally best choice. The right option is the one that meets your needs without creating more cost or maintenance than it saves.</p>
+                    <h3>Start with the workflow, not the feature list</h3>
+                    <p>Write down the steps your team takes today, where delays or repeated work happen, and which constraints matter. Then look for existing products that support those needs. A standard tool is often a sensible fit when your process is common and the product can be configured without awkward workarounds.</p>
+                    <h3>Consider the whole cost of ownership</h3>
+                    <p>Compare subscription and setup costs with implementation, training, data migration, support, and future changes. Custom development may make sense when a distinctive workflow is central to your service or available products cannot meet essential requirements—but custom software also needs ongoing care.</p>
+                    <h3>Choose the smallest useful next step</h3>
+                    <p>Before committing to a large build, test your assumptions. Map a simplified process, trial an existing tool, or prototype the most important feature. Real feedback helps clarify what is worth investing in.</p>
+                </article>
+                <article class="insight-article reveal" id="project-brief">
+                    <p class="eyebrow">Project planning · 3 min read</p>
+                    <h2>What to include in a useful software project brief</h2>
+                    <p class="insight-article-intro">You do not need a technical specification to start a good conversation. A short brief about the problem and the people involved is a strong foundation.</p>
+                    <h3>Explain the goal and audience</h3>
+                    <p>Describe what you want to improve, who will use the solution, and how they handle the task today. Include the main frustration or opportunity that led you to explore a project.</p>
+                    <h3>Describe the essential tasks</h3>
+                    <p>List the most important things a user should be able to do. Separate must-haves from ideas for later, and mention any existing systems, data, or services the solution may need to connect with.</p>
+                    <h3>Share practical constraints</h3>
+                    <p>Include a target timeframe, approximate budget range if available, required devices or accessibility needs, and who will provide feedback or approve decisions. Note any privacy, security, or compliance requirements you already know about.</p>
+                    <p>A brief can change as you learn. Its purpose is to make the first discussion more useful—not to lock every detail before the work begins.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="project-cta-section">
+            <div class="container project-cta reveal">
+                <div><p class="eyebrow">Have a question?</p><h2>Let’s find a practical way forward.</h2></div>
+                <a class="btn btn-primary" href="index.html#contact">Talk to Motech <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="logo footer-logo" href="index.html#home"><span class="brand-mark" aria-hidden="true">M</span><span class="logo-text">MOTECH <span>TECHNOLOGY</span></span></a>
+        <p>Building digital experiences for a more connected world.</p>
+        <a class="footer-cta" href="index.html#contact">Start a project <span aria-hidden="true">↗</span></a>
+        <nav class="footer-links" aria-label="Footer navigation"><a href="about.html">About</a><a href="index.html#services">Services</a><a href="projects.html">Our work</a><a href="index.html#approach">Approach</a><a href="insights.html" aria-current="page">Insights</a><a href="future-research.html">Future research</a><a href="index.html#contact">Contact</a></nav>
+        <small>© 2026 MOTECH TECHNOLOGY. All rights reserved.</small>
+        <a class="footer-back-to-top" href="index.html#home">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
