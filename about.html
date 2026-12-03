@@ -22,7 +22,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <nav class="navbar navbar-curved" aria-label="Main navigation">
         <div class="nav-container">
-            <a class="logo" href="index.html#home" aria-label="MOTECH TECHNOLOGY home"><span class="brand-mark" aria-hidden="true">M</span><span class="logo-text"><span>MOTECH</span><span class="logo-subtitle">TECHNOLOGY</span></span></a>
+            <a class="logo" href="index.html#home" aria-label="MOTECH TECHNOLOGY home"><img class="brand-mark" src="Photos/motech-icon.svg" alt=""><span class="logo-text"><span>MOTECH</span><span class="logo-subtitle">TECHNOLOGY</span></span></a>
             <div class="nav-center" id="primary-menu">
                 <ul class="nav-menu">
                     <li class="nav-dropdown">
@@ -37,15 +37,28 @@
                             <li class="dropdown-footer"><a href="index.html#services">View all services <span aria-hidden="true">↗</span></a></li>
                         </ul>
                     </li>
-                    <li><a href="index.html#services" class="nav-link">Services</a></li>
-                    <li><a href="projects.html#work" class="nav-link">Our work</a></li>
-                    <li><a href="index.html#approach" class="nav-link">Approach</a></li>
+                    <li class="nav-dropdown">
+                        <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-menu">
+                            Explore <span class="dropdown-chevron" aria-hidden="true">⌄</span>
+                        </button>
+                        <ul class="dropdown-menu" id="explore-menu">
+                            <li class="dropdown-heading"><span>Explore MOTECH</span><small>Our services, work and approach</small></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">01</span><span><strong>Services</strong><small>What we can build for you</small></span></a></li>
+                            <li><a class="dropdown-link" href="projects.html#work"><span class="dropdown-index">02</span><span><strong>Our work</strong><small>Selected projects and results</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#approach"><span class="dropdown-index">03</span><span><strong>Approach</strong><small>How we work together</small></span></a></li>
+                        </ul>
+                    </li>
                     <li><a href="insights.html" class="nav-link">Insights</a></li>
                     <li><a href="future-research.html" class="nav-link">Research</a></li>
                 </ul>
                 <div class="nav-actions">
                     <a class="nav-action nav-action-primary" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
                     <a class="nav-action nav-action-secondary" href="about.html" aria-current="page">About Motech</a>
+                    <div class="social-links nav-social-links" role="group" aria-label="Social media">
+                        <a class="social-link social-link--instagram" href="https://instagram.com/ssong.dev" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#instagram"></use></svg></a>
+                        <a class="social-link social-link--x" href="https://x.com/Ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#x"></use></svg></a>
+                        <a class="social-link social-link--tiktok" href="https://www.tiktok.com/@ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#tiktok"></use></svg></a>
+                    </div>
                 </div>
             </div>
             <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
@@ -63,7 +76,7 @@
             <div class="container projects-hero-grid">
                 <div class="projects-hero-copy reveal">
                     <div class="dynamic-island" aria-label="MOTECH Technology studio, online">
-                        <span class="island-mark" aria-hidden="true">M</span>
+                        <img class="island-mark" src="Photos/motech-icon.svg" alt="">
                         <span class="island-label"><strong>MOTECH</strong><small>Digital studio</small></span>
                         <span class="island-live"><span class="island-pulse"></span> Online</span>
                     </div>
@@ -76,7 +89,7 @@
                     <a class="btn btn-primary" href="index.html#contact">Tell us what you're working on <span aria-hidden="true">↗</span></a>
                 </div>
                 <div class="projects-hero-image about-hero-image reveal">
-                    <img src="Photos/IMG_3794.jpg" alt="MOTECH TECHNOLOGY's digital work in action" fetchpriority="high">
+                    <img src="Photos/IMG_3794.webp" alt="MOTECH TECHNOLOGY's digital work in action" fetchpriority="high">
                     <div class="image-caption"><span class="live-dot" aria-hidden="true"></span> People first. Technology always.</div>
                 </div>
             </div>
@@ -85,7 +98,7 @@
         <section class="section-shell about-story-section">
             <div class="container about-story-grid">
                 <div class="section-head reveal">
-                    <div class="section-island"><span class="section-island-brand" aria-hidden="true">M</span><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">Our story</span><span class="section-island-live" aria-hidden="true"></span></div>
+                    <div class="section-island"><img class="section-island-brand" src="Photos/motech-icon.svg" alt=""><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">Our story</span><span class="section-island-live" aria-hidden="true"></span></div>
                     <h2 class="section-title">How we got here, and where we're going.</h2>
                 </div>
                 <div class="about-story-copy reveal">
@@ -100,7 +113,7 @@
         <section class="capabilities-section about-mission-section">
             <div class="container">
                 <div class="section-head reveal">
-                    <div class="section-island"><span class="section-island-brand" aria-hidden="true">M</span><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">What drives us</span><span class="section-island-live" aria-hidden="true"></span></div>
+                    <div class="section-island"><img class="section-island-brand" src="Photos/motech-icon.svg" alt=""><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">What drives us</span><span class="section-island-live" aria-hidden="true"></span></div>
                     <h2 class="section-title">Our mission: make technology a lever, not a barrier.</h2>
                     <p class="section-note">Every decision comes back to one question: does this help the people using it accomplish something meaningful?</p>
                 </div>
@@ -133,7 +146,7 @@
         <section class="capabilities-section about-principles-section">
             <div class="container">
                 <div class="section-head reveal">
-                    <div class="section-island"><span class="section-island-brand" aria-hidden="true">M</span><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">How we work</span><span class="section-island-live" aria-hidden="true"></span></div>
+                    <div class="section-island"><img class="section-island-brand" src="Photos/motech-icon.svg" alt=""><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">How we work</span><span class="section-island-live" aria-hidden="true"></span></div>
                     <h2 class="section-title">A thoughtful partner, at every step.</h2>
                     <p class="section-note">Strong outcomes come from clear priorities, useful design, dependable engineering, and an open working relationship.</p>
                 </div>
@@ -149,7 +162,7 @@
         <section class="about-values-section">
             <div class="container">
                 <div class="section-head reveal">
-                    <div class="section-island"><span class="section-island-brand" aria-hidden="true">M</span><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">What we stand for</span><span class="section-island-live" aria-hidden="true"></span></div>
+                    <div class="section-island"><img class="section-island-brand" src="Photos/motech-icon.svg" alt=""><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">What we stand for</span><span class="section-island-live" aria-hidden="true"></span></div>
                     <h2 class="section-title">Values that guide our work.</h2>
                 </div>
                 <div class="about-values-grid">
@@ -176,14 +189,14 @@
         <section class="about-team-section">
             <div class="container">
                 <div class="section-head reveal">
-                    <div class="section-island"><span class="section-island-brand" aria-hidden="true">M</span><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">Meet the team</span><span class="section-island-live" aria-hidden="true"></span></div>
+                    <div class="section-island"><img class="section-island-brand" src="Photos/motech-icon.svg" alt=""><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">Meet the team</span><span class="section-island-live" aria-hidden="true"></span></div>
                     <h2 class="section-title">People who make the work thoughtful.</h2>
                     <p class="section-note">A small, focused team bringing strategy, design, and engineering together to build technology people can rely on.</p>
                 </div>
                 <div class="about-team-grid">
                     <article class="about-team-card about-team-card-featured reveal">
                         <div class="about-team-avatar about-team-avatar-photo">
-                            <img src="Photos/Moson.png" alt="Moson Emmanuel, Co-founder of MOTECH TECHNOLOGY">
+                            <img src="Photos/moson.jpeg" alt="Moson Emmanuel, Co-founder of MOTECH TECHNOLOGY">
                         </div>
                         <div class="about-team-card-copy">
                             <p class="about-team-role">Co-founder</p>
@@ -191,16 +204,20 @@
                             <p>Leads MOTECH's product direction, bringing technology and the practical needs of growing organizations into one clear vision.</p>
                         </div>
                     </article>
-                    <article class="about-team-card reveal">
-                        <div class="about-team-avatar" aria-hidden="true">AW</div>
+                    <article class="about-team-card about-team-card-featured reveal">
+                        <div class="about-team-avatar about-team-avatar-photo">
+                            <img src="Photos/IMG_4266.jpg" alt="Moson Emmanuel, Co-founder of MOTECH TECHNOLOGY">
+                        </div>
                         <div class="about-team-card-copy">
                             <p class="about-team-role">Product Designer · Demo profile</p>
                             <h3>Amina Wanjiku</h3>
                             <p>Translates complex requirements into clear, accessible experiences that help people move through important tasks with confidence.</p>
                         </div>
                     </article>
-                    <article class="about-team-card reveal">
-                        <div class="about-team-avatar" aria-hidden="true">DO</div>
+                    <article class="about-team-card about-team-card-featured reveal">
+                        <div class="about-team-avatar about-team-avatar-photo">
+                            <img src="Photos/IMG_1320.jpg" alt="Moson Emmanuel, Co-founder of MOTECH TECHNOLOGY">
+                        </div>
                         <div class="about-team-card-copy">
                             <p class="about-team-role">Software Engineer · Demo profile</p>
                             <h3>David Otieno</h3>
@@ -213,20 +230,29 @@
 
         <section class="project-cta-section">
             <div class="container project-cta reveal">
-                <div><div class="section-island"><span class="section-island-brand" aria-hidden="true">M</span><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">Let's work together</span><span class="section-island-live" aria-hidden="true"></span></div><h2>Have an idea or a challenge to solve?</h2></div>
+                <div><div class="section-island"><img class="section-island-brand" src="Photos/motech-icon.svg" alt=""><span class="section-island-name">MOTECH<span>STUDIO</span></span><span class="section-island-divider"></span><span class="section-island-topic">Let's work together</span><span class="section-island-live" aria-hidden="true"></span></div><h2>Have an idea or a challenge to solve?</h2></div>
                 <a class="btn btn-primary" href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <a class="logo footer-logo" href="index.html#home"><span class="brand-mark" aria-hidden="true">M</span><span class="logo-text">MOTECH <span>TECHNOLOGY</span></span></a>
+        <a class="logo footer-logo" href="index.html#home"><img class="brand-mark" src="Photos/motech-icon.svg" alt=""><span class="logo-text">MOTECH <span>TECHNOLOGY</span></span></a>
         <p>Building digital experiences for a more connected world.</p>
         <a class="footer-cta" href="index.html#contact">Start a project <span aria-hidden="true">↗</span></a>
+        <div class="social-links footer-social-links" role="group" aria-label="Social media">
+            <a class="social-link social-link--instagram" href="https://instagram.com/ssong.dev" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#instagram"></use></svg></a>
+            <a class="social-link social-link--x" href="https://x.com/Ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#x"></use></svg></a>
+            <a class="social-link social-link--tiktok" href="https://www.tiktok.com/@ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#tiktok"></use></svg></a>
+        </div>
         <nav class="footer-links" aria-label="Footer navigation"><a href="about.html" aria-current="page">About</a><a href="index.html#services">Services</a><a href="projects.html">Our work</a><a href="index.html#approach">Approach</a><a href="insights.html">Insights</a><a href="future-research.html">Future research</a><a href="index.html#contact">Contact</a></nav>
         <small>© 2026 MOTECH TECHNOLOGY. All rights reserved.</small>
         <a class="footer-back-to-top" href="index.html#home">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
+    <a class="whatsapp-float" href="https://wa.me/256778632598" target="_blank" rel="noopener noreferrer" aria-label="Chat with MOTECH on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#whatsapp"></use></svg>
+        <span class="whatsapp-label">Chat with us</span>
+    </a>
     <script src="script.js"></script>
 </body>
 </html>

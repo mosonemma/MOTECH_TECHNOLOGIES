@@ -17,15 +17,39 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <nav class="navbar navbar-curved" aria-label="Main navigation">
         <div class="nav-container">
-            <a class="logo" href="index.html#home" aria-label="MOTECH TECHNOLOGY home"><span class="brand-mark" aria-hidden="true">M</span><span class="logo-text"><span>MOTECH</span><span class="logo-subtitle">TECHNOLOGY</span></span></a>
-            <div class="nav-actions"><a class="nav-action nav-action-primary" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a><a class="nav-action nav-action-secondary" href="about.html">About Motech</a></div>
+            <a class="logo" href="index.html#home" aria-label="MOTECH TECHNOLOGY home"><img class="brand-mark" src="Photos/motech-icon.svg" alt=""><span class="logo-text"><span>MOTECH</span><span class="logo-subtitle">TECHNOLOGY</span></span></a>
+            <div class="nav-center" id="primary-menu">
+                <ul class="nav-menu">
+                    <li class="nav-dropdown">
+                        <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="explore-menu">
+                            Explore <span class="dropdown-chevron" aria-hidden="true">⌄</span>
+                        </button>
+                        <ul class="dropdown-menu" id="explore-menu">
+                            <li class="dropdown-heading"><span>Explore MOTECH</span><small>Our services, work and approach</small></li>
+                            <li><a class="dropdown-link" href="index.html#services"><span class="dropdown-index">01</span><span><strong>Services</strong><small>What we can build for you</small></span></a></li>
+                            <li><a class="dropdown-link" href="projects.html#work"><span class="dropdown-index">02</span><span><strong>Our work</strong><small>Selected projects and results</small></span></a></li>
+                            <li><a class="dropdown-link" href="index.html#approach"><span class="dropdown-index">03</span><span><strong>Approach</strong><small>How we work together</small></span></a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="nav-actions">
+                    <a class="nav-action nav-action-primary" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
+                    <a class="nav-action nav-action-secondary" href="about.html">About Motech</a>
+                    <div class="social-links nav-social-links" role="group" aria-label="Social media">
+                        <a class="social-link social-link--instagram" href="https://instagram.com/ssong.dev" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#instagram"></use></svg></a>
+                        <a class="social-link social-link--x" href="https://x.com/Ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#x"></use></svg></a>
+                        <a class="social-link social-link--tiktok" href="https://www.tiktok.com/@ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#tiktok"></use></svg></a>
+                    </div>
+                </div>
+            </div>
             <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24"><path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"></path></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42 1.42m11.3-11.3 1.42-1.42"></path></svg></span></span><span class="theme-toggle-label">Dark mode</span></button>
+            <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu"><span></span><span></span><span></span></button>
         </div>
     </nav>
     <main id="main">
         <section class="not-found-page">
             <div class="not-found-card reveal">
-                <div class="dynamic-island"><span class="island-mark" aria-hidden="true">M</span><span class="island-label"><strong>MOTECH</strong><small>Digital studio</small></span><span class="island-live"><span class="island-pulse"></span> Online</span></div>
+                <div class="dynamic-island"><img class="island-mark" src="Photos/motech-icon.svg" alt=""><span class="island-label"><strong>MOTECH</strong><small>Digital studio</small></span><span class="island-live"><span class="island-pulse"></span> Online</span></div>
                 <p class="eyebrow">Error 404</p>
                 <h1 class="hero-title">This page took a wrong turn<span class="title-period">.</span></h1>
                 <p class="hero-subtitle">The page may have moved, been renamed, or never existed. Let us help you get back to something useful.</p>
@@ -33,7 +57,20 @@
             </div>
         </section>
     </main>
-    <footer class="footer"><a class="logo footer-logo" href="index.html#home"><span class="brand-mark" aria-hidden="true">M</span><span class="logo-text">MOTECH <span>TECHNOLOGY</span></span></a><p>Building digital experiences for a more connected world.</p><small>© 2026 MOTECH TECHNOLOGY. All rights reserved.</small></footer>
+    <footer class="footer">
+        <a class="logo footer-logo" href="index.html#home"><img class="brand-mark" src="Photos/motech-icon.svg" alt=""><span class="logo-text">MOTECH <span>TECHNOLOGY</span></span></a>
+        <p>Building digital experiences for a more connected world.</p>
+        <div class="social-links footer-social-links" role="group" aria-label="Social media">
+            <a class="social-link social-link--instagram" href="https://instagram.com/ssong.dev" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#instagram"></use></svg></a>
+            <a class="social-link social-link--x" href="https://x.com/Ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#x"></use></svg></a>
+            <a class="social-link social-link--tiktok" href="https://www.tiktok.com/@ssong_dev" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#tiktok"></use></svg></a>
+        </div>
+        <small>© 2026 MOTECH TECHNOLOGY. All rights reserved.</small>
+    </footer>
+    <a class="whatsapp-float" href="https://wa.me/256778632598" target="_blank" rel="noopener noreferrer" aria-label="Chat with MOTECH on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="Photos/social-icons.svg#whatsapp"></use></svg>
+        <span class="whatsapp-label">Chat with us</span>
+    </a>
     <script src="script.js"></script>
 </body>
 </html>

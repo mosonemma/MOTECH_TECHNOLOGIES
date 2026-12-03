@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#907bff"/>
-      <stop offset="1" stop-color="#5fbcf6"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="18" fill="#090d18"/>
-  <path d="M14 47V17h8l10 14 10-14h8v30h-9V31L32 44l-9-13v16z" fill="url(#brand)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 200 200" role="img" aria-label="MOTECH Technology logo">
+  <rect width="200" height="200" rx="50" fill="#2446E0"/>
+  <path d="M62 40 L100 30 L146 42" fill="none" stroke="#F6F8FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <circle cx="100" cy="30" r="5" fill="#F6F8FC"/>
+  <circle cx="146" cy="42" r="5" fill="#F6F8FC"/>
+  <circle cx="52" cy="46" r="10" fill="none" stroke="#F6F8FC" stroke-width="6" stroke-dasharray="4.5 4.2"/>
+  <circle cx="52" cy="46" r="6" fill="none" stroke="#F6F8FC" stroke-width="3"/>
+  <rect x="38" y="66" width="108" height="70" rx="9" fill="#F6F8FC"/>
+  <path d="M26 144 H158 v2 a8 8 0 0 1 -8 8 H34 a8 8 0 0 1 -8 -8 Z" fill="#F6F8FC"/>
+  <path d="M76 88 L62 101 L76 114 M108 88 L122 101 L108 114" fill="none" stroke="#2446E0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 86 L88 116" fill="none" stroke="#0B1B3F" stroke-width="6" stroke-linecap="round"/>
+  <rect x="136" y="92" width="40" height="68" rx="9" fill="#0B1B3F" stroke="#2446E0" stroke-width="5"/>
+  <rect x="136" y="92" width="40" height="68" rx="9" fill="none" stroke="#F6F8FC" stroke-width="3"/>
+  <path d="M148 104 H164 M148 114 H160" fill="none" stroke="#F6F8FC" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="156" cy="150" r="3" fill="#F6F8FC"/>
 </svg>

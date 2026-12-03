@@ -1,8 +1,7 @@
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-center');
-const dropdown = document.querySelector('.nav-dropdown');
-const dropdownToggle = document.querySelector('.dropdown-toggle');
+const dropdowns = document.querySelectorAll('.nav-dropdown');
 const themeToggle = document.querySelector('.theme-toggle');
 const themeColor = document.querySelector('meta[name="theme-color"]');
 
@@ -29,8 +28,10 @@ if (themeToggle) {
 }
 
 function closeDropdown() {
-    dropdown?.classList.remove('is-open');
-    dropdownToggle?.setAttribute('aria-expanded', 'false');
+    dropdowns.forEach(dropdown => {
+        dropdown.classList.remove('is-open');
+        dropdown.querySelector('.dropdown-toggle')?.setAttribute('aria-expanded', 'false');
+    });
 }
 
 function closeMenu() {
@@ -49,19 +50,28 @@ if (hamburger && navMenu) {
         hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
     });
 
-    navMenu.querySelectorAll('.nav-menu > li > .nav-link:not(.dropdown-toggle), .dropdown-link, .nav-action').forEach(link => {
+    navMenu.querySelectorAll('.nav-menu > li > .nav-link:not(.dropdown-toggle), .dropdown-link, .nav-action, .social-link').forEach(link => {
         link.addEventListener('click', closeMenu);
     });
 }
 
-if (dropdown && dropdownToggle) {
-    dropdownToggle.addEventListener('click', () => {
-        const isOpen = dropdown.classList.toggle('is-open');
-        dropdownToggle.setAttribute('aria-expanded', String(isOpen));
-    });
+dropdowns.forEach(dropdown => {
+    const dropdownToggle = dropdown.querySelector('.dropdown-toggle');
+    if (!dropdownToggle) return;
 
+    dropdownToggle.addEventListener('click', () => {
+        const isOpen = dropdown.classList.contains('is-open');
+        closeDropdown();
+        if (isOpen) return;
+
+        dropdown.classList.add('is-open');
+        dropdownToggle.setAttribute('aria-expanded', 'true');
+    });
+});
+
+if (dropdowns.length) {
     document.addEventListener('click', event => {
-        if (!dropdown.contains(event.target)) closeDropdown();
+        if (![...dropdowns].some(dropdown => dropdown.contains(event.target))) closeDropdown();
     });
 }
 
