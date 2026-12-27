@@ -4241,3 +4241,31 @@ html[data-theme="dark"] .research-method-step p { color: #98a6bb; }
   .not-found-page { padding: 40px 20px; }
   .not-found-card { padding: 42px; }
 }
+
+/* Projects page: shares the .insights-hero treatment, with a full-bleed photo. */
+.work-hero .projects-hero-grid { position: static; }
+.work-hero .hero-actions,
+.work-hero .hero-proof { justify-content: center; }
+.work-hero .hero-proof { margin-top: 22px; }
+.work-hero .hero-proof p { color: #d7ddec; }
+.work-hero .btn-secondary,
+html[data-theme="dark"] .work-hero .btn-secondary {
+  color: #fff;
+  border-color: rgba(255, 255, 255, .36);
+  background: rgba(12, 18, 32, .42);
+}
+.work-hero .btn-secondary:hover,
+html[data-theme="dark"] .work-hero .btn-secondary:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, .65);
+  background: rgba(12, 18, 32, .62);
+}
+
+/* Projects page: service cards use the same icon tiles as the home page. */
+.solution-card { grid-template-columns: 45px 1fr; }
+.solution-card .service-icon { margin-bottom: 0; }
+.solution-card .service-number { margin-bottom: 7px; font-size: .66rem; line-height: 1.4; }
+
+/* Project screenshots: keep each site's header visible when the card crops the image. */
+.featured-image img,
+.case-study-image img { object-position: top; }
