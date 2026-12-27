@@ -1234,7 +1234,7 @@ body{
 }
 .nav-container{
   display:grid;
-  grid-template-columns:minmax(155px,1fr) auto minmax(235px,1fr) auto;
+  grid-template-columns:minmax(155px,1fr) auto minmax(max-content,1fr) auto;
   align-items:center;
   gap:clamp(16px,2.4vw,36px);
   padding-top:13px;
@@ -1393,9 +1393,16 @@ html[data-theme="light"] .social-link:hover{
   background:rgba(112,88,223,.08);
 }
 
+/* Laptop header: drop the least important pieces first so nothing collides. */
+@media (max-width: 1200px) and (min-width: 901px){
+  .nav-container>.theme-toggle .theme-toggle-label{ display:none; }
+}
+@media (max-width: 1000px) and (min-width: 901px){
+  .nav-social-links{ display:none; }
+}
 @media (max-width: 1050px) and (min-width: 781px){
   .nav-container{
-    grid-template-columns:minmax(140px,1fr) auto minmax(205px,1fr) auto;
+    grid-template-columns:minmax(140px,1fr) auto minmax(max-content,1fr) auto;
     gap:15px;
   }
   .nav-center{ gap:18px; }
@@ -4244,6 +4251,13 @@ html[data-theme="dark"] .research-method-step p { color: #98a6bb; }
 
 /* Projects page: shares the .insights-hero treatment, with a full-bleed photo. */
 .work-hero .projects-hero-grid { position: static; }
+.work-hero .projects-hero-image::after {
+  background: linear-gradient(90deg, rgba(8, 13, 25, .52), rgba(8, 13, 25, .34) 50%, rgba(8, 13, 25, .52));
+}
+.work-hero .projects-hero-copy::before {
+  background: rgba(7, 12, 23, .5);
+  backdrop-filter: blur(3px);
+}
 .work-hero .hero-actions,
 .work-hero .hero-proof { justify-content: center; }
 .work-hero .hero-proof { margin-top: 22px; }
@@ -4269,3 +4283,6 @@ html[data-theme="dark"] .work-hero .btn-secondary:hover {
 /* Project screenshots: keep each site's header visible when the card crops the image. */
 .featured-image img,
 .case-study-image img { object-position: top; }
+
+/* Research page: link from a research card to its live product. */
+.research-project-card .text-link { margin-top: 20px; padding-top: 0; }
