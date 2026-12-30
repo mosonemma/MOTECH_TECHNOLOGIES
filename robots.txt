@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://motechtechnology.com/sitemap.xml
+Sitemap: https://motechtechnologies.netlify.app/sitemap.xml

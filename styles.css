@@ -710,7 +710,7 @@ body{
   font: 800 0.9rem var(--font-display);
   letter-spacing: 0.08em;
 }
-.logo-text span{ color: #b7c1d5; font-weight: 500; }
+.logo-text span{ color: inherit; font-weight: 500; }
 .nav-menu{ gap: 30px; }
 .nav-link{
   font: 500 0.88rem var(--font-body);
@@ -1699,7 +1699,7 @@ body{
   box-shadow:0 4px 11px rgba(101,107,194,.2);
 }
 .logo-text{ color:#182338; }
-.logo-text .logo-subtitle{ color:#718097; }
+.logo-text .logo-subtitle{ color:#59677c; }
 .nav-link,.nav-link:hover,.nav-link.active{ color:#506078; }
 .nav-link:hover,.nav-link.active{ color:#172238; }
 .nav-link::after{ background:#715fe1; }
@@ -4286,3 +4286,32 @@ html[data-theme="dark"] .work-hero .btn-secondary:hover {
 
 /* Research page: link from a research card to its live product. */
 .research-project-card .text-link { margin-top: 20px; padding-top: 0; }
+
+/* Home page: two featured projects per row on landscape screens.
+   A leftover last card spans the row and keeps the image-beside-text layout. */
+@media (min-width: 781px) and (orientation: landscape){
+  .featured-grid{ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px; }
+  .featured-grid .featured-project + .featured-project{ margin-top:0; }
+  .featured-grid .featured-project:not(:last-child:nth-child(odd)){
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto 1fr;
+    gap:0;
+    align-items:stretch;
+  }
+  .featured-grid .featured-project:not(:last-child:nth-child(odd)) .featured-info{
+    display:flex;
+    flex-direction:column;
+    padding:16px 8px 4px;
+  }
+  .featured-grid .featured-project:not(:last-child:nth-child(odd)) .text-link{ margin-top:auto; }
+  .featured-grid .featured-project:not(:last-child:nth-child(odd)) .project-tags{ margin-bottom:12px; }
+  .featured-grid .featured-project:last-child:nth-child(odd){ grid-column:1 / -1; }
+}
+
+/* Home page headline: a full sentence, so it runs smaller than a two-word title. */
+.company-hero .hero-title{
+  max-width:850px;
+  font-size:clamp(2.1rem,1.4rem + 2.6vw,3.4rem);
+  letter-spacing:-.05em;
+  text-wrap:balance;
+}
